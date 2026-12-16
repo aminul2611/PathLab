@@ -1,6 +1,6 @@
 # PathLab Studio
 
-**Version 0.2**
+**Version 0.3**
 
 Draw a graph, run an algorithm, and step through each decision. PathLab also lets you build deterministic finite automata (DFAs), test event deadlines, and find graph paths whose labels match a pattern.
 
