@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>PathLab · Automata and Graph Theory</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23613aec'/%3E%3Cpath d='M8 20 16 8 24 21 8 20' fill='none' stroke='white' stroke-width='2'/%3E%3Cg fill='white'%3E%3Ccircle cx='8' cy='20' r='3.5'/%3E%3Ccircle cx='16' cy='8' r='3.5'/%3E%3Ccircle cx='24' cy='21' r='3.5'/%3E%3C/g%3E%3C/svg%3E">
+
+  <!-- All assets are local. No internet connection is needed. -->
+  <!-- styles:start -->
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <!-- styles:end -->
+</head>
+<body>
+  <!-- app.js draws the graph and renders the controls here. -->
+  <div id="app"></div>
+  <dialog id="notes" aria-labelledby="noteTitle"></dialog>
+  <noscript>Turn on JavaScript to run the simulations.</noscript>
+
+  <!-- Load defaults first, then the algorithms, then the interface. -->
+  <!-- scripts:start -->
+  <script src="settings.js"></script>
+  <script src="automata.js"></script>
+  <script src="graph.js"></script>
+  <script src="drawing.js"></script>
+  <script src="app.js"></script>
+  <script src="studio.js"></script>
+  <!-- scripts:end -->
+</body>
+</html>
